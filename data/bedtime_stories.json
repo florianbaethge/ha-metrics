@@ -2,8 +2,8 @@
  "repo": "florianbaethge/bedtime_stories",
  "current": {
   "repo": "florianbaethge/bedtime_stories",
-  "collected_at": "2026-11-28T14:09:25Z",
-  "date": "2026-11-28",
+  "collected_at": "2026-11-29T14:11:51Z",
+  "date": "2026-11-29",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -12,14 +12,47 @@
   "stars": 2,
   "forks": 0,
   "watchers": 0,
-  "pushed_at": "2026-10-28T12:08:17Z",
+  "pushed_at": "2026-11-29T14:11:25Z",
   "archived": false,
   "open_issues": [],
-  "open_prs": [],
+  "open_prs": [
+   {
+    "number": 17,
+    "title": "feat: limit playback actions to chosen players (v0.8.0)",
+    "user": "florianbaethge",
+    "created_at": "2026-11-29T14:11:27Z",
+    "updated_at": "2026-11-29T14:11:27Z",
+    "comments": 0,
+    "labels": [],
+    "url": "https://github.com/florianbaethge/bedtime_stories/pull/17",
+    "draft": false
+   }
+  ],
   "open_issues_count": 0,
-  "open_prs_count": 0,
-  "recently_closed": [],
+  "open_prs_count": 1,
+  "recently_closed": [
+   {
+    "number": 16,
+    "title": "feat: night light & playback actions (v0.7.0)",
+    "is_pr": true,
+    "closed_at": "2026-11-29T12:16:40Z",
+    "url": "https://github.com/florianbaethge/bedtime_stories/pull/16"
+   }
+  ],
   "releases": [
+   {
+    "tag": "v0.7.0",
+    "name": "v0.7.0",
+    "published_at": "2026-11-29T12:16:51Z",
+    "prerelease": false,
+    "assets": [
+     {
+      "name": "bedtime_stories.zip",
+      "downloads": 1
+     }
+    ],
+    "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.7.0"
+   },
    {
     "tag": "v0.6.0",
     "name": "v0.6.0",
@@ -28,7 +61,7 @@
     "assets": [
      {
       "name": "bedtime_stories.zip",
-      "downloads": 18
+      "downloads": 19
      }
     ],
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.6.0"
@@ -41,7 +74,7 @@
     "assets": [
      {
       "name": "bedtime_stories.zip",
-      "downloads": 19
+      "downloads": 20
      }
     ],
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.5.0"
@@ -54,7 +87,7 @@
     "assets": [
      {
       "name": "bedtime_stories.zip",
-      "downloads": 2
+      "downloads": 3
      }
     ],
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.4.0"
@@ -67,7 +100,7 @@
     "assets": [
      {
       "name": "bedtime_stories.zip",
-      "downloads": 1
+      "downloads": 2
      }
     ],
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.3.1"
@@ -153,30 +186,25 @@
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 40,
+  "downloads_total": 45,
   "latest_release": {
-   "tag": "v0.6.0",
-   "name": "v0.6.0",
-   "published_at": "2026-10-28T12:08:21Z",
+   "tag": "v0.7.0",
+   "name": "v0.7.0",
+   "published_at": "2026-11-29T12:16:51Z",
    "prerelease": false,
    "assets": [
     {
      "name": "bedtime_stories.zip",
-     "downloads": 18
+     "downloads": 1
     }
    ],
-   "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.6.0"
+   "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.7.0"
   },
   "stars_last_7d": [],
   "forks_last_7d": [],
   "views_14d": 1,
   "views_14d_unique": 1,
   "views_daily": [
-   {
-    "timestamp": "2026-11-14T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-11-15T00:00:00Z",
     "count": 0,
@@ -241,16 +269,16 @@
     "timestamp": "2026-11-27T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-11-28T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 35,
+  "clones_14d": 38,
   "clones_14d_unique": 15,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-14T00:00:00Z",
-    "count": 2,
-    "uniques": 2
-   },
    {
     "timestamp": "2026-11-15T00:00:00Z",
     "count": 1,
@@ -315,6 +343,11 @@
     "timestamp": "2026-11-27T00:00:00Z",
     "count": 1,
     "uniques": 1
+   },
+   {
+    "timestamp": "2026-11-28T00:00:00Z",
+    "count": 5,
+    "uniques": 2
    }
   ],
   "referrers": [],
@@ -1867,6 +1900,20 @@
    "views_14d_unique": 1,
    "clones_14d": 35,
    "latest_release": "v0.6.0"
+  },
+  {
+   "date": "2026-11-29",
+   "collected_at": "2026-11-29T14:11:51Z",
+   "stars": 2,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 0,
+   "open_prs_count": 1,
+   "downloads_total": 45,
+   "views_14d": 1,
+   "views_14d_unique": 1,
+   "clones_14d": 38,
+   "latest_release": "v0.7.0"
   }
  ]
 }
