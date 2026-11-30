@@ -2,8 +2,8 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-11-29T14:12:09Z",
-  "date": "2026-11-29",
+  "collected_at": "2026-11-30T16:52:22Z",
+  "date": "2026-11-30",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -28,7 +28,7 @@
     "assets": [
      {
       "name": "advanced_cover.zip",
-      "downloads": 32
+      "downloads": 33
      }
     ],
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.11.0"
@@ -41,7 +41,7 @@
     "assets": [
      {
       "name": "advanced_cover.zip",
-      "downloads": 32
+      "downloads": 33
      }
     ],
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.10.0"
@@ -252,7 +252,7 @@
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 135,
+  "downloads_total": 137,
   "latest_release": {
    "tag": "v0.11.0",
    "name": "v0.11.0",
@@ -261,7 +261,7 @@
    "assets": [
     {
      "name": "advanced_cover.zip",
-     "downloads": 32
+     "downloads": 33
     }
    ],
    "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.11.0"
@@ -271,11 +271,6 @@
   "views_14d": 5,
   "views_14d_unique": 5,
   "views_daily": [
-   {
-    "timestamp": "2026-11-15T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-11-16T00:00:00Z",
     "count": 0,
@@ -340,16 +335,16 @@
     "timestamp": "2026-11-28T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-11-29T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
   "clones_14d": 68,
   "clones_14d_unique": 29,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-15T00:00:00Z",
-    "count": 1,
-    "uniques": 1
-   },
    {
     "timestamp": "2026-11-16T00:00:00Z",
     "count": 27,
@@ -414,6 +409,11 @@
     "timestamp": "2026-11-28T00:00:00Z",
     "count": 6,
     "uniques": 3
+   },
+   {
+    "timestamp": "2026-11-29T00:00:00Z",
+    "count": 1,
+    "uniques": 1
    }
   ],
   "referrers": [],
@@ -1988,6 +1988,20 @@
    "open_issues_count": 0,
    "open_prs_count": 0,
    "downloads_total": 135,
+   "views_14d": 5,
+   "views_14d_unique": 5,
+   "clones_14d": 68,
+   "latest_release": "v0.11.0"
+  },
+  {
+   "date": "2026-11-30",
+   "collected_at": "2026-11-30T16:52:22Z",
+   "stars": 1,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues_count": 0,
+   "open_prs_count": 0,
+   "downloads_total": 137,
    "views_14d": 5,
    "views_14d_unique": 5,
    "clones_14d": 68,
