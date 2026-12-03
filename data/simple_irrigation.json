@@ -2,8 +2,8 @@
  "repo": "florianbaethge/simple_irrigation",
  "current": {
   "repo": "florianbaethge/simple_irrigation",
-  "collected_at": "2026-12-01T23:48:27Z",
-  "date": "2026-12-01",
+  "collected_at": "2026-12-03T04:56:58Z",
+  "date": "2026-12-03",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -36,7 +36,7 @@
     "assets": [
      {
       "name": "simple_irrigation.zip",
-      "downloads": 434
+      "downloads": 437
      }
     ],
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
@@ -346,7 +346,7 @@
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 2770,
+  "downloads_total": 2773,
   "latest_release": {
    "tag": "v1.14.0",
    "name": "v1.14.0",
@@ -355,7 +355,7 @@
    "assets": [
     {
      "name": "simple_irrigation.zip",
-     "downloads": 434
+     "downloads": 437
     }
    ],
    "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
@@ -365,11 +365,6 @@
   "views_14d": 41,
   "views_14d_unique": 27,
   "views_daily": [
-   {
-    "timestamp": "2026-11-17T00:00:00Z",
-    "count": 1,
-    "uniques": 1
-   },
    {
     "timestamp": "2026-11-18T00:00:00Z",
     "count": 4,
@@ -434,16 +429,16 @@
     "timestamp": "2026-11-30T00:00:00Z",
     "count": 2,
     "uniques": 2
+   },
+   {
+    "timestamp": "2026-12-01T00:00:00Z",
+    "count": 1,
+    "uniques": 1
    }
   ],
-  "clones_14d": 265,
-  "clones_14d_unique": 64,
+  "clones_14d": 297,
+  "clones_14d_unique": 80,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-17T00:00:00Z",
-    "count": 5,
-    "uniques": 4
-   },
    {
     "timestamp": "2026-11-18T00:00:00Z",
     "count": 4,
@@ -508,13 +503,18 @@
     "timestamp": "2026-11-30T00:00:00Z",
     "count": 8,
     "uniques": 7
+   },
+   {
+    "timestamp": "2026-12-01T00:00:00Z",
+    "count": 37,
+    "uniques": 20
    }
   ],
   "referrers": [
    {
     "referrer": "Google",
-    "count": 7,
-    "uniques": 7
+    "count": 8,
+    "uniques": 8
    },
    {
     "referrer": "github.com",
@@ -2160,6 +2160,20 @@
    "views_14d": 41,
    "views_14d_unique": 27,
    "clones_14d": 265,
+   "latest_release": "v1.14.0"
+  },
+  {
+   "date": "2026-12-03",
+   "collected_at": "2026-12-03T04:56:58Z",
+   "stars": 13,
+   "forks": 7,
+   "watchers": 1,
+   "open_issues_count": 0,
+   "open_prs_count": 0,
+   "downloads_total": 2773,
+   "views_14d": 41,
+   "views_14d_unique": 27,
+   "clones_14d": 297,
    "latest_release": "v1.14.0"
   }
  ]
