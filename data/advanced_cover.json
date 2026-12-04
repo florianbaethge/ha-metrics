@@ -2,21 +2,32 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-12-03T04:57:35Z",
-  "date": "2026-12-03",
+  "collected_at": "2026-12-04T05:55:27Z",
+  "date": "2026-12-04",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
   "description": "Rule-based, scenario-driven cover automation for Home Assistant with a sidebar panel. HACS-compatible.",
   "default_branch": "main",
-  "stars": 1,
+  "stars": 2,
   "forks": 1,
   "watchers": 0,
   "pushed_at": "2026-12-01T08:59:54Z",
   "archived": false,
-  "open_issues": [],
+  "open_issues": [
+   {
+    "number": 27,
+    "title": "Running a scenario with Aqara Curtain Controller CD-M01D results in an error",
+    "user": "pbtsrc",
+    "created_at": "2026-12-03T13:35:12Z",
+    "updated_at": "2026-12-03T13:36:08Z",
+    "comments": 0,
+    "labels": [],
+    "url": "https://github.com/florianbaethge/advanced_cover/issues/27"
+   }
+  ],
   "open_prs": [],
-  "open_issues_count": 0,
+  "open_issues_count": 1,
   "open_prs_count": 0,
   "recently_closed": [
    {
@@ -36,7 +47,7 @@
     "assets": [
      {
       "name": "advanced_cover.zip",
-      "downloads": 35
+      "downloads": 37
      }
     ],
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.11.0"
@@ -260,7 +271,7 @@
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 139,
+  "downloads_total": 141,
   "latest_release": {
    "tag": "v0.11.0",
    "name": "v0.11.0",
@@ -269,26 +280,16 @@
    "assets": [
     {
      "name": "advanced_cover.zip",
-     "downloads": 35
+     "downloads": 37
     }
    ],
    "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.11.0"
   },
   "stars_last_7d": [],
   "forks_last_7d": [],
-  "views_14d": 4,
-  "views_14d_unique": 4,
+  "views_14d": 16,
+  "views_14d_unique": 7,
   "views_daily": [
-   {
-    "timestamp": "2026-11-18T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "timestamp": "2026-11-19T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-11-20T00:00:00Z",
     "count": 0,
@@ -348,21 +349,21 @@
     "timestamp": "2026-12-01T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-02T00:00:00Z",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-03T00:00:00Z",
+    "count": 12,
+    "uniques": 3
    }
   ],
-  "clones_14d": 78,
-  "clones_14d_unique": 33,
+  "clones_14d": 86,
+  "clones_14d_unique": 37,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-18T00:00:00Z",
-    "count": 2,
-    "uniques": 2
-   },
-   {
-    "timestamp": "2026-11-19T00:00:00Z",
-    "count": 5,
-    "uniques": 3
-   },
    {
     "timestamp": "2026-11-20T00:00:00Z",
     "count": 1,
@@ -422,15 +423,43 @@
     "timestamp": "2026-12-01T00:00:00Z",
     "count": 38,
     "uniques": 18
+   },
+   {
+    "timestamp": "2026-12-02T00:00:00Z",
+    "count": 13,
+    "uniques": 7
+   },
+   {
+    "timestamp": "2026-12-03T00:00:00Z",
+    "count": 2,
+    "uniques": 2
    }
   ],
-  "referrers": [],
+  "referrers": [
+   {
+    "referrer": "github.com",
+    "count": 3,
+    "uniques": 2
+   }
+  ],
   "top_paths": [
    {
     "path": "/florianbaethge/advanced_cover",
     "title": "Overview",
-    "count": 2,
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "path": "/florianbaethge/advanced_cover/issues",
+    "title": "/issues",
+    "count": 3,
     "uniques": 2
+   },
+   {
+    "path": "/florianbaethge/advanced_cover/releases",
+    "title": "/releases",
+    "count": 2,
+    "uniques": 1
    },
    {
     "path": "/florianbaethge/advanced_cover/blob/main/docs/card.md",
@@ -441,6 +470,30 @@
    {
     "path": "/florianbaethge/advanced_cover/blob/main/docs/concepts.md",
     "title": "/blob/main/docs/concepts.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/florianbaethge/advanced_cover/blob/main/docs/panel.md",
+    "title": "/blob/main/docs/panel.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/florianbaethge/advanced_cover/issues/27",
+    "title": "/issues/27",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/florianbaethge/advanced_cover/issues/new",
+    "title": "/issues/new",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/florianbaethge/advanced_cover/releases/tag/v0.11.0",
+    "title": "/releases/tag/v0.11.0",
     "count": 1,
     "uniques": 1
    }
@@ -2041,6 +2094,20 @@
    "views_14d": 4,
    "views_14d_unique": 4,
    "clones_14d": 78,
+   "latest_release": "v0.11.0"
+  },
+  {
+   "date": "2026-12-04",
+   "collected_at": "2026-12-04T05:55:27Z",
+   "stars": 2,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 141,
+   "views_14d": 16,
+   "views_14d_unique": 7,
+   "clones_14d": 86,
    "latest_release": "v0.11.0"
   }
  ]
