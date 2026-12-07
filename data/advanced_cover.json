@@ -2,8 +2,8 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-12-06T14:22:39Z",
-  "date": "2026-12-06",
+  "collected_at": "2026-12-07T16:56:32Z",
+  "date": "2026-12-07",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -12,13 +12,39 @@
   "stars": 2,
   "forks": 1,
   "watchers": 0,
-  "pushed_at": "2026-12-01T08:59:54Z",
+  "pushed_at": "2026-12-07T16:32:28Z",
   "archived": false,
   "open_issues": [],
-  "open_prs": [],
+  "open_prs": [
+   {
+    "number": 30,
+    "title": "chore: bump version to 0.11.1",
+    "user": "florianbaethge",
+    "created_at": "2026-12-07T16:32:31Z",
+    "updated_at": "2026-12-07T16:32:31Z",
+    "comments": 0,
+    "labels": [],
+    "url": "https://github.com/florianbaethge/advanced_cover/pull/30",
+    "draft": false
+   }
+  ],
   "open_issues_count": 0,
-  "open_prs_count": 0,
+  "open_prs_count": 1,
   "recently_closed": [
+   {
+    "number": 29,
+    "title": "chore: update dependencies, test against current Home Assistant, add Renovate",
+    "is_pr": true,
+    "closed_at": "2026-12-07T16:27:20Z",
+    "url": "https://github.com/florianbaethge/advanced_cover/pull/29"
+   },
+   {
+    "number": 28,
+    "title": "fix: count a move as executed when the device did not answer but the cover arrived",
+    "is_pr": true,
+    "closed_at": "2026-12-07T15:38:10Z",
+    "url": "https://github.com/florianbaethge/advanced_cover/pull/28"
+   },
    {
     "number": 27,
     "title": "Running a scenario with Aqara Curtain Controller CD-M01D results in an error",
@@ -43,7 +69,7 @@
     "assets": [
      {
       "name": "advanced_cover.zip",
-      "downloads": 38
+      "downloads": 39
      }
     ],
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.11.0"
@@ -267,7 +293,7 @@
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 142,
+  "downloads_total": 143,
   "latest_release": {
    "tag": "v0.11.0",
    "name": "v0.11.0",
@@ -276,7 +302,7 @@
    "assets": [
     {
      "name": "advanced_cover.zip",
-     "downloads": 38
+     "downloads": 39
     }
    ],
    "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.11.0"
@@ -286,11 +312,6 @@
   "views_14d": 21,
   "views_14d_unique": 5,
   "views_daily": [
-   {
-    "timestamp": "2026-11-22T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-11-23T00:00:00Z",
     "count": 0,
@@ -355,16 +376,16 @@
     "timestamp": "2026-12-05T00:00:00Z",
     "count": 7,
     "uniques": 1
+   },
+   {
+    "timestamp": "2026-12-06T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 88,
-  "clones_14d_unique": 39,
+  "clones_14d": 91,
+  "clones_14d_unique": 40,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-22T00:00:00Z",
-    "count": 1,
-    "uniques": 1
-   },
    {
     "timestamp": "2026-11-23T00:00:00Z",
     "count": 4,
@@ -429,6 +450,11 @@
     "timestamp": "2026-12-05T00:00:00Z",
     "count": 3,
     "uniques": 3
+   },
+   {
+    "timestamp": "2026-12-06T00:00:00Z",
+    "count": 4,
+    "uniques": 2
    }
   ],
   "referrers": [
@@ -2120,6 +2146,20 @@
    "views_14d": 21,
    "views_14d_unique": 5,
    "clones_14d": 88,
+   "latest_release": "v0.11.0"
+  },
+  {
+   "date": "2026-12-07",
+   "collected_at": "2026-12-07T16:56:32Z",
+   "stars": 2,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues_count": 0,
+   "open_prs_count": 1,
+   "downloads_total": 143,
+   "views_14d": 21,
+   "views_14d_unique": 5,
+   "clones_14d": 91,
    "latest_release": "v0.11.0"
   }
  ]
