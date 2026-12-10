@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:55:19Z",
+ "generated_at": "2026-12-10T20:49:32Z",
  "owner": "florianbaethge",
  "repos": [
   {
@@ -10,7 +10,7 @@
    "watchers": 1,
    "open_issues_count": 1,
    "open_prs_count": 0,
-   "downloads_total": 2786,
+   "downloads_total": 2787,
    "views_14d": 55,
    "clones_14d": 239,
    "latest_release": "v1.14.0",
@@ -21,7 +21,7 @@
     "open_issues_count": 0,
     "open_prs_count": 0
    },
-   "prev_date": "2026-12-08",
+   "prev_date": "2026-12-09",
    "errors": [
     "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
    ]
@@ -41,11 +41,11 @@
    "delta_vs_prev_day": {
     "stars": 0,
     "forks": 0,
-    "downloads_total": 1,
+    "downloads_total": 0,
     "open_issues_count": 0,
     "open_prs_count": 0
    },
-   "prev_date": "2026-12-08",
+   "prev_date": "2026-12-09",
    "errors": [
     "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
    ]
@@ -58,18 +58,18 @@
    "watchers": 0,
    "open_issues_count": 1,
    "open_prs_count": 0,
-   "downloads_total": 169,
+   "downloads_total": 172,
    "views_14d": 26,
    "clones_14d": 180,
    "latest_release": "v0.11.1",
    "delta_vs_prev_day": {
     "stars": 0,
     "forks": 0,
-    "downloads_total": 8,
+    "downloads_total": 3,
     "open_issues_count": 0,
     "open_prs_count": 0
    },
-   "prev_date": "2026-12-08",
+   "prev_date": "2026-12-09",
    "errors": [
     "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
    ]
@@ -93,7 +93,7 @@
     "open_issues_count": 0,
     "open_prs_count": 0
    },
-   "prev_date": "2026-12-08",
+   "prev_date": "2026-12-09",
    "errors": [
     "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
    ]

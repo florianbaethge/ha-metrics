@@ -2,8 +2,8 @@
  "repo": "florianbaethge/deluxe_room_card",
  "current": {
   "repo": "florianbaethge/deluxe_room_card",
-  "collected_at": "2026-12-09T18:56:14Z",
-  "date": "2026-12-09",
+  "collected_at": "2026-12-10T20:50:31Z",
+  "date": "2026-12-10",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -1944,6 +1944,20 @@
   {
    "date": "2026-12-09",
    "collected_at": "2026-12-09T18:56:14Z",
+   "stars": 1,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 0,
+   "views_14d": 0,
+   "views_14d_unique": 0,
+   "clones_14d": 74,
+   "latest_release": "v0.4.3"
+  },
+  {
+   "date": "2026-12-10",
+   "collected_at": "2026-12-10T20:50:31Z",
    "stars": 1,
    "forks": 0,
    "watchers": 0,
