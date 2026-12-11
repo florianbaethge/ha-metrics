@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:49:32Z",
+ "generated_at": "2026-12-11T21:55:13Z",
  "owner": "florianbaethge",
  "repos": [
   {
@@ -10,18 +10,18 @@
    "watchers": 1,
    "open_issues_count": 1,
    "open_prs_count": 0,
-   "downloads_total": 2787,
-   "views_14d": 55,
-   "clones_14d": 239,
+   "downloads_total": 2791,
+   "views_14d": 52,
+   "clones_14d": 345,
    "latest_release": "v1.14.0",
    "delta_vs_prev_day": {
     "stars": 0,
     "forks": 0,
-    "downloads_total": 1,
+    "downloads_total": 4,
     "open_issues_count": 0,
     "open_prs_count": 0
    },
-   "prev_date": "2026-12-09",
+   "prev_date": "2026-12-10",
    "errors": [
     "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
    ]
@@ -36,7 +36,7 @@
    "open_prs_count": 0,
    "downloads_total": 67,
    "views_14d": 0,
-   "clones_14d": 162,
+   "clones_14d": 158,
    "latest_release": "v0.8.1",
    "delta_vs_prev_day": {
     "stars": 0,
@@ -45,7 +45,7 @@
     "open_issues_count": 0,
     "open_prs_count": 0
    },
-   "prev_date": "2026-12-09",
+   "prev_date": "2026-12-10",
    "errors": [
     "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
    ]
@@ -58,9 +58,9 @@
    "watchers": 0,
    "open_issues_count": 1,
    "open_prs_count": 0,
-   "downloads_total": 172,
-   "views_14d": 26,
-   "clones_14d": 180,
+   "downloads_total": 175,
+   "views_14d": 31,
+   "clones_14d": 182,
    "latest_release": "v0.11.1",
    "delta_vs_prev_day": {
     "stars": 0,
@@ -69,7 +69,7 @@
     "open_issues_count": 0,
     "open_prs_count": 0
    },
-   "prev_date": "2026-12-09",
+   "prev_date": "2026-12-10",
    "errors": [
     "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
    ]
@@ -93,7 +93,7 @@
     "open_issues_count": 0,
     "open_prs_count": 0
    },
-   "prev_date": "2026-12-09",
+   "prev_date": "2026-12-10",
    "errors": [
     "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
    ]
