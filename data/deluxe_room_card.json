@@ -2,8 +2,8 @@
  "repo": "florianbaethge/deluxe_room_card",
  "current": {
   "repo": "florianbaethge/deluxe_room_card",
-  "collected_at": "2026-12-11T21:56:08Z",
-  "date": "2026-12-11",
+  "collected_at": "2026-12-12T20:42:24Z",
+  "date": "2026-12-12",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -20,7 +20,7 @@
     "title": "Dependency Dashboard",
     "user": "renovate[bot]",
     "created_at": "2026-12-07T17:13:19Z",
-    "updated_at": "2026-12-07T17:13:19Z",
+    "updated_at": "2026-12-12T17:14:35Z",
     "comments": 0,
     "labels": [],
     "url": "https://github.com/florianbaethge/deluxe_room_card/issues/11"
@@ -127,16 +127,6 @@
   "views_14d_unique": 0,
   "views_daily": [
    {
-    "timestamp": "2026-11-26T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "timestamp": "2026-11-27T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
     "timestamp": "2026-11-28T00:00:00Z",
     "count": 0,
     "uniques": 0
@@ -195,21 +185,21 @@
     "timestamp": "2026-12-09T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-10T00:00:00Z",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-11T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 74,
-  "clones_14d_unique": 35,
+  "clones_14d": 73,
+  "clones_14d_unique": 34,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-26T00:00:00Z",
-    "count": 2,
-    "uniques": 2
-   },
-   {
-    "timestamp": "2026-11-27T00:00:00Z",
-    "count": 1,
-    "uniques": 1
-   },
    {
     "timestamp": "2026-11-28T00:00:00Z",
     "count": 3,
@@ -269,6 +259,16 @@
     "timestamp": "2026-12-09T00:00:00Z",
     "count": 4,
     "uniques": 4
+   },
+   {
+    "timestamp": "2026-12-10T00:00:00Z",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "timestamp": "2026-12-11T00:00:00Z",
+    "count": 1,
+    "uniques": 1
    }
   ],
   "referrers": [],
@@ -1981,6 +1981,20 @@
    "views_14d": 0,
    "views_14d_unique": 0,
    "clones_14d": 74,
+   "latest_release": "v0.4.3"
+  },
+  {
+   "date": "2026-12-12",
+   "collected_at": "2026-12-12T20:42:24Z",
+   "stars": 1,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 0,
+   "views_14d": 0,
+   "views_14d_unique": 0,
+   "clones_14d": 73,
    "latest_release": "v0.4.3"
   }
  ]
