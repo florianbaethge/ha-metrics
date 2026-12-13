@@ -2,8 +2,8 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-12-12T20:42:06Z",
-  "date": "2026-12-12",
+  "collected_at": "2026-12-13T19:53:49Z",
+  "date": "2026-12-13",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -50,13 +50,6 @@
     "is_pr": true,
     "closed_at": "2026-12-07T15:38:10Z",
     "url": "https://github.com/florianbaethge/advanced_cover/pull/28"
-   },
-   {
-    "number": 27,
-    "title": "Running a scenario with Aqara Curtain Controller CD-M01D results in an error",
-    "is_pr": false,
-    "closed_at": "2026-12-05T22:42:31Z",
-    "url": "https://github.com/florianbaethge/advanced_cover/issues/27"
    }
   ],
   "releases": [
@@ -68,7 +61,7 @@
     "assets": [
      {
       "name": "advanced_cover.zip",
-      "downloads": 31
+      "downloads": 32
      }
     ],
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.11.1"
@@ -305,7 +298,7 @@
     "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 175,
+  "downloads_total": 176,
   "latest_release": {
    "tag": "v0.11.1",
    "name": "v0.11.1",
@@ -314,7 +307,7 @@
    "assets": [
     {
      "name": "advanced_cover.zip",
-     "downloads": 31
+     "downloads": 32
     }
    ],
    "url": "https://github.com/florianbaethge/advanced_cover/releases/tag/v0.11.1"
@@ -2257,6 +2250,20 @@
    "open_issues_count": 1,
    "open_prs_count": 0,
    "downloads_total": 175,
+   "views_14d": 34,
+   "views_14d_unique": 4,
+   "clones_14d": 179,
+   "latest_release": "v0.11.1"
+  },
+  {
+   "date": "2026-12-13",
+   "collected_at": "2026-12-13T19:53:49Z",
+   "stars": 2,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 176,
    "views_14d": 34,
    "views_14d_unique": 4,
    "clones_14d": 179,
