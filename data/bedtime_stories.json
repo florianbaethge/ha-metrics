@@ -2,8 +2,8 @@
  "repo": "florianbaethge/bedtime_stories",
  "current": {
   "repo": "florianbaethge/bedtime_stories",
-  "collected_at": "2026-12-13T19:53:32Z",
-  "date": "2026-12-13",
+  "collected_at": "2026-12-14T22:29:47Z",
+  "date": "2026-12-14",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -29,22 +29,7 @@
   "open_prs": [],
   "open_issues_count": 1,
   "open_prs_count": 0,
-  "recently_closed": [
-   {
-    "number": 20,
-    "title": "chore: release v0.8.1",
-    "is_pr": true,
-    "closed_at": "2026-12-07T16:10:37Z",
-    "url": "https://github.com/florianbaethge/bedtime_stories/pull/20"
-   },
-   {
-    "number": 19,
-    "title": "chore: update dependencies, test against HA 2026.12, add Renovate",
-    "is_pr": true,
-    "closed_at": "2026-12-07T16:05:29Z",
-    "url": "https://github.com/florianbaethge/bedtime_stories/pull/19"
-   }
-  ],
+  "recently_closed": [],
   "releases": [
    {
     "tag": "v0.8.1",
@@ -54,7 +39,7 @@
     "assets": [
      {
       "name": "bedtime_stories.zip",
-      "downloads": 8
+      "downloads": 10
      }
     ],
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.8.1"
@@ -67,7 +52,7 @@
     "assets": [
      {
       "name": "bedtime_stories.zip",
-      "downloads": 12
+      "downloads": 13
      }
     ],
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.8.0"
@@ -80,7 +65,7 @@
     "assets": [
      {
       "name": "bedtime_stories.zip",
-      "downloads": 4
+      "downloads": 5
      }
     ],
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.7.0"
@@ -218,7 +203,7 @@
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 68,
+  "downloads_total": 72,
   "latest_release": {
    "tag": "v0.8.1",
    "name": "v0.8.1",
@@ -227,7 +212,7 @@
    "assets": [
     {
      "name": "bedtime_stories.zip",
-     "downloads": 8
+     "downloads": 10
     }
    ],
    "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.8.1"
@@ -237,16 +222,6 @@
   "views_14d": 0,
   "views_14d_unique": 0,
   "views_daily": [
-   {
-    "timestamp": "2026-11-28T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "timestamp": "2026-11-29T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-11-30T00:00:00Z",
     "count": 0,
@@ -306,21 +281,21 @@
     "timestamp": "2026-12-11T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-12T00:00:00Z",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-13T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 159,
-  "clones_14d_unique": 54,
+  "clones_14d": 115,
+  "clones_14d_unique": 45,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-28T00:00:00Z",
-    "count": 5,
-    "uniques": 2
-   },
-   {
-    "timestamp": "2026-11-29T00:00:00Z",
-    "count": 44,
-    "uniques": 12
-   },
    {
     "timestamp": "2026-11-30T00:00:00Z",
     "count": 4,
@@ -378,6 +353,16 @@
    },
    {
     "timestamp": "2026-12-11T00:00:00Z",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "timestamp": "2026-12-12T00:00:00Z",
+    "count": 4,
+    "uniques": 3
+   },
+   {
+    "timestamp": "2026-12-13T00:00:00Z",
     "count": 1,
     "uniques": 1
    }
@@ -2120,6 +2105,20 @@
    "views_14d": 0,
    "views_14d_unique": 0,
    "clones_14d": 159,
+   "latest_release": "v0.8.1"
+  },
+  {
+   "date": "2026-12-14",
+   "collected_at": "2026-12-14T22:29:47Z",
+   "stars": 2,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 72,
+   "views_14d": 0,
+   "views_14d_unique": 0,
+   "clones_14d": 115,
    "latest_release": "v0.8.1"
   }
  ]
