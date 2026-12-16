@@ -2,8 +2,8 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-12-14T22:30:05Z",
-  "date": "2026-12-14",
+  "collected_at": "2026-12-16T01:07:12Z",
+  "date": "2026-12-16",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -12,7 +12,7 @@
   "stars": 2,
   "forks": 1,
   "watchers": 0,
-  "pushed_at": "2026-12-07T16:57:20Z",
+  "pushed_at": "2026-12-15T20:45:35Z",
   "archived": false,
   "open_issues": [
    {
@@ -20,7 +20,7 @@
     "title": "Dependency Dashboard",
     "user": "renovate[bot]",
     "created_at": "2026-12-07T17:13:15Z",
-    "updated_at": "2026-12-12T20:17:14Z",
+    "updated_at": "2026-12-15T20:46:27Z",
     "comments": 0,
     "labels": [],
     "url": "https://github.com/florianbaethge/advanced_cover/issues/31"
@@ -29,7 +29,15 @@
   "open_prs": [],
   "open_issues_count": 1,
   "open_prs_count": 0,
-  "recently_closed": [],
+  "recently_closed": [
+   {
+    "number": 32,
+    "title": "frontend: use the entity state names from home-assistant-js-websocket",
+    "is_pr": true,
+    "closed_at": "2026-12-15T20:45:32Z",
+    "url": "https://github.com/florianbaethge/advanced_cover/pull/32"
+   }
+  ],
   "releases": [
    {
     "tag": "v0.11.1",
@@ -2250,6 +2258,20 @@
   {
    "date": "2026-12-14",
    "collected_at": "2026-12-14T22:30:05Z",
+   "stars": 2,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 180,
+   "views_14d": 34,
+   "views_14d_unique": 4,
+   "clones_14d": 179,
+   "latest_release": "v0.11.1"
+  },
+  {
+   "date": "2026-12-16",
+   "collected_at": "2026-12-16T01:07:12Z",
    "stars": 2,
    "forks": 1,
    "watchers": 0,

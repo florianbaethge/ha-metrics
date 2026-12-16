@@ -2,17 +2,17 @@
  "repo": "florianbaethge/simple_irrigation",
  "current": {
   "repo": "florianbaethge/simple_irrigation",
-  "collected_at": "2026-12-14T22:29:29Z",
-  "date": "2026-12-14",
+  "collected_at": "2026-12-16T01:06:37Z",
+  "date": "2026-12-16",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
   "description": "Irrigation scheduler with a built-in panel — zones, cycles & watering modes",
   "default_branch": "main",
   "stars": 13,
-  "forks": 7,
+  "forks": 8,
   "watchers": 1,
-  "pushed_at": "2026-12-07T16:56:46Z",
+  "pushed_at": "2026-12-15T20:41:10Z",
   "archived": false,
   "open_issues": [
    {
@@ -20,7 +20,7 @@
     "title": "Dependency Dashboard",
     "user": "renovate[bot]",
     "created_at": "2026-12-07T17:13:50Z",
-    "updated_at": "2026-12-12T16:39:28Z",
+    "updated_at": "2026-12-15T20:42:12Z",
     "comments": 0,
     "labels": [],
     "url": "https://github.com/florianbaethge/simple_irrigation/issues/76"
@@ -29,7 +29,15 @@
   "open_prs": [],
   "open_issues_count": 1,
   "open_prs_count": 0,
-  "recently_closed": [],
+  "recently_closed": [
+   {
+    "number": 77,
+    "title": "frontend: use the entity state names from home-assistant-js-websocket",
+    "is_pr": true,
+    "closed_at": "2026-12-15T20:41:10Z",
+    "url": "https://github.com/florianbaethge/simple_irrigation/pull/77"
+   }
+  ],
   "releases": [
    {
     "tag": "v1.14.0",
@@ -39,7 +47,7 @@
     "assets": [
      {
       "name": "simple_irrigation.zip",
-      "downloads": 460
+      "downloads": 461
      }
     ],
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
@@ -349,7 +357,7 @@
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 2797,
+  "downloads_total": 2798,
   "latest_release": {
    "tag": "v1.14.0",
    "name": "v1.14.0",
@@ -358,13 +366,19 @@
    "assets": [
     {
      "name": "simple_irrigation.zip",
-     "downloads": 460
+     "downloads": 461
     }
    ],
    "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
   },
   "stars_last_7d": [],
-  "forks_last_7d": [],
+  "forks_last_7d": [
+   {
+    "user": "maartenla",
+    "at": "2026-12-15T09:04:32Z",
+    "url": "https://github.com/maartenla/simple_irrigation"
+   }
+  ],
   "views_14d": 56,
   "views_14d_unique": 26,
   "views_daily": [
@@ -2339,6 +2353,20 @@
    "open_issues_count": 1,
    "open_prs_count": 0,
    "downloads_total": 2797,
+   "views_14d": 56,
+   "views_14d_unique": 26,
+   "clones_14d": 358,
+   "latest_release": "v1.14.0"
+  },
+  {
+   "date": "2026-12-16",
+   "collected_at": "2026-12-16T01:06:37Z",
+   "stars": 13,
+   "forks": 8,
+   "watchers": 1,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 2798,
    "views_14d": 56,
    "views_14d_unique": 26,
    "clones_14d": 358,
