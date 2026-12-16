@@ -2,7 +2,7 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-12-16T01:07:12Z",
+  "collected_at": "2026-12-16T15:57:14Z",
   "date": "2026-12-16",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
@@ -304,16 +304,6 @@
   "views_14d_unique": 4,
   "views_daily": [
    {
-    "timestamp": "2026-11-30T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "timestamp": "2026-12-01T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
     "timestamp": "2026-12-02T00:00:00Z",
     "count": 0,
     "uniques": 0
@@ -372,21 +362,21 @@
     "timestamp": "2026-12-13T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-14T00:00:00Z",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-15T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 179,
-  "clones_14d_unique": 64,
+  "clones_14d": 163,
+  "clones_14d_unique": 53,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-30T00:00:00Z",
-    "count": 3,
-    "uniques": 3
-   },
-   {
-    "timestamp": "2026-12-01T00:00:00Z",
-    "count": 38,
-    "uniques": 18
-   },
    {
     "timestamp": "2026-12-02T00:00:00Z",
     "count": 13,
@@ -446,6 +436,16 @@
     "timestamp": "2026-12-13T00:00:00Z",
     "count": 2,
     "uniques": 2
+   },
+   {
+    "timestamp": "2026-12-14T00:00:00Z",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "timestamp": "2026-12-15T00:00:00Z",
+    "count": 23,
+    "uniques": 7
    }
   ],
   "referrers": [
@@ -2271,7 +2271,7 @@
   },
   {
    "date": "2026-12-16",
-   "collected_at": "2026-12-16T01:07:12Z",
+   "collected_at": "2026-12-16T15:57:14Z",
    "stars": 2,
    "forks": 1,
    "watchers": 0,
@@ -2280,7 +2280,7 @@
    "downloads_total": 180,
    "views_14d": 34,
    "views_14d_unique": 4,
-   "clones_14d": 179,
+   "clones_14d": 163,
    "latest_release": "v0.11.1"
   }
  ]

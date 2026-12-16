@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:06:37Z",
+ "generated_at": "2026-12-16T15:56:34Z",
  "owner": "florianbaethge",
  "repos": [
   {
@@ -10,14 +10,14 @@
    "watchers": 1,
    "open_issues_count": 1,
    "open_prs_count": 0,
-   "downloads_total": 2798,
-   "views_14d": 56,
-   "clones_14d": 358,
+   "downloads_total": 2799,
+   "views_14d": 60,
+   "clones_14d": 341,
    "latest_release": "v1.14.0",
    "delta_vs_prev_day": {
     "stars": 0,
     "forks": 1,
-    "downloads_total": 1,
+    "downloads_total": 2,
     "open_issues_count": 0,
     "open_prs_count": 0
    },
@@ -35,8 +35,8 @@
    "open_issues_count": 1,
    "open_prs_count": 0,
    "downloads_total": 72,
-   "views_14d": 0,
-   "clones_14d": 115,
+   "views_14d": 2,
+   "clones_14d": 110,
    "latest_release": "v0.8.1",
    "delta_vs_prev_day": {
     "stars": 0,
@@ -60,7 +60,7 @@
    "open_prs_count": 0,
    "downloads_total": 180,
    "views_14d": 34,
-   "clones_14d": 179,
+   "clones_14d": 163,
    "latest_release": "v0.11.1",
    "delta_vs_prev_day": {
     "stars": 0,
@@ -84,7 +84,7 @@
    "open_prs_count": 0,
    "downloads_total": 0,
    "views_14d": 0,
-   "clones_14d": 74,
+   "clones_14d": 78,
    "latest_release": "v0.4.3",
    "delta_vs_prev_day": {
     "stars": 0,

@@ -2,7 +2,7 @@
  "repo": "florianbaethge/bedtime_stories",
  "current": {
   "repo": "florianbaethge/bedtime_stories",
-  "collected_at": "2026-12-16T01:06:54Z",
+  "collected_at": "2026-12-16T15:56:55Z",
   "date": "2026-12-16",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
@@ -227,19 +227,9 @@
   },
   "stars_last_7d": [],
   "forks_last_7d": [],
-  "views_14d": 0,
-  "views_14d_unique": 0,
+  "views_14d": 2,
+  "views_14d_unique": 1,
   "views_daily": [
-   {
-    "timestamp": "2026-11-30T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "timestamp": "2026-12-01T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-12-02T00:00:00Z",
     "count": 0,
@@ -299,21 +289,21 @@
     "timestamp": "2026-12-13T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-14T00:00:00Z",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "timestamp": "2026-12-15T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 115,
-  "clones_14d_unique": 45,
+  "clones_14d": 110,
+  "clones_14d_unique": 40,
   "clones_daily": [
-   {
-    "timestamp": "2026-11-30T00:00:00Z",
-    "count": 4,
-    "uniques": 3
-   },
-   {
-    "timestamp": "2026-12-01T00:00:00Z",
-    "count": 23,
-    "uniques": 9
-   },
    {
     "timestamp": "2026-12-02T00:00:00Z",
     "count": 16,
@@ -373,10 +363,27 @@
     "timestamp": "2026-12-13T00:00:00Z",
     "count": 1,
     "uniques": 1
+   },
+   {
+    "timestamp": "2026-12-14T00:00:00Z",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "timestamp": "2026-12-15T00:00:00Z",
+    "count": 21,
+    "uniques": 6
    }
   ],
   "referrers": [],
-  "top_paths": []
+  "top_paths": [
+   {
+    "path": "/florianbaethge/bedtime_stories/blob/main/docs/card.md",
+    "title": "/blob/main/docs/card.md",
+    "count": 2,
+    "uniques": 1
+   }
+  ]
  },
  "history": [
   {
@@ -2131,16 +2138,16 @@
   },
   {
    "date": "2026-12-16",
-   "collected_at": "2026-12-16T01:06:54Z",
+   "collected_at": "2026-12-16T15:56:55Z",
    "stars": 2,
    "forks": 0,
    "watchers": 0,
    "open_issues_count": 1,
    "open_prs_count": 0,
    "downloads_total": 72,
-   "views_14d": 0,
-   "views_14d_unique": 0,
-   "clones_14d": 115,
+   "views_14d": 2,
+   "views_14d_unique": 1,
+   "clones_14d": 110,
    "latest_release": "v0.8.1"
   }
  ]
