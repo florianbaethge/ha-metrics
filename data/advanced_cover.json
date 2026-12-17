@@ -2,8 +2,8 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-12-16T15:57:14Z",
-  "date": "2026-12-16",
+  "collected_at": "2026-12-17T11:39:19Z",
+  "date": "2026-12-17",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -2272,6 +2272,20 @@
   {
    "date": "2026-12-16",
    "collected_at": "2026-12-16T15:57:14Z",
+   "stars": 2,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 180,
+   "views_14d": 34,
+   "views_14d_unique": 4,
+   "clones_14d": 163,
+   "latest_release": "v0.11.1"
+  },
+  {
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17T11:39:19Z",
    "stars": 2,
    "forks": 1,
    "watchers": 0,

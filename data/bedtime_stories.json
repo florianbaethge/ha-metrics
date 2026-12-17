@@ -2,8 +2,8 @@
  "repo": "florianbaethge/bedtime_stories",
  "current": {
   "repo": "florianbaethge/bedtime_stories",
-  "collected_at": "2026-12-16T15:56:55Z",
-  "date": "2026-12-16",
+  "collected_at": "2026-12-17T11:39:00Z",
+  "date": "2026-12-17",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -47,7 +47,7 @@
     "assets": [
      {
       "name": "bedtime_stories.zip",
-      "downloads": 10
+      "downloads": 11
      }
     ],
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.8.1"
@@ -211,7 +211,7 @@
     "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 72,
+  "downloads_total": 73,
   "latest_release": {
    "tag": "v0.8.1",
    "name": "v0.8.1",
@@ -220,7 +220,7 @@
    "assets": [
     {
      "name": "bedtime_stories.zip",
-     "downloads": 10
+     "downloads": 11
     }
    ],
    "url": "https://github.com/florianbaethge/bedtime_stories/releases/tag/v0.8.1"
@@ -230,11 +230,6 @@
   "views_14d": 2,
   "views_14d_unique": 1,
   "views_daily": [
-   {
-    "timestamp": "2026-12-02T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-12-03T00:00:00Z",
     "count": 0,
@@ -299,16 +294,16 @@
     "timestamp": "2026-12-15T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-16T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 110,
-  "clones_14d_unique": 40,
+  "clones_14d": 100,
+  "clones_14d_unique": 34,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-02T00:00:00Z",
-    "count": 16,
-    "uniques": 12
-   },
    {
     "timestamp": "2026-12-03T00:00:00Z",
     "count": 1,
@@ -373,6 +368,11 @@
     "timestamp": "2026-12-15T00:00:00Z",
     "count": 21,
     "uniques": 6
+   },
+   {
+    "timestamp": "2026-12-16T00:00:00Z",
+    "count": 6,
+    "uniques": 5
    }
   ],
   "referrers": [],
@@ -2148,6 +2148,20 @@
    "views_14d": 2,
    "views_14d_unique": 1,
    "clones_14d": 110,
+   "latest_release": "v0.8.1"
+  },
+  {
+   "date": "2026-12-17",
+   "collected_at": "2026-12-17T11:39:00Z",
+   "stars": 2,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 73,
+   "views_14d": 2,
+   "views_14d_unique": 1,
+   "clones_14d": 100,
    "latest_release": "v0.8.1"
   }
  ]
