@@ -2,8 +2,8 @@
  "repo": "florianbaethge/simple_irrigation",
  "current": {
   "repo": "florianbaethge/simple_irrigation",
-  "collected_at": "2026-12-17T11:38:41Z",
-  "date": "2026-12-17",
+  "collected_at": "2026-12-18T11:15:55Z",
+  "date": "2026-12-18",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -47,7 +47,7 @@
     "assets": [
      {
       "name": "simple_irrigation.zip",
-      "downloads": 465
+      "downloads": 466
      }
     ],
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
@@ -357,7 +357,7 @@
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 2802,
+  "downloads_total": 2803,
   "latest_release": {
    "tag": "v1.14.0",
    "name": "v1.14.0",
@@ -366,7 +366,7 @@
    "assets": [
     {
      "name": "simple_irrigation.zip",
-     "downloads": 465
+     "downloads": 466
     }
    ],
    "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
@@ -379,14 +379,9 @@
     "url": "https://github.com/maartenla/simple_irrigation"
    }
   ],
-  "views_14d": 58,
+  "views_14d": 62,
   "views_14d_unique": 28,
   "views_daily": [
-   {
-    "timestamp": "2026-12-03T00:00:00Z",
-    "count": 6,
-    "uniques": 3
-   },
    {
     "timestamp": "2026-12-04T00:00:00Z",
     "count": 6,
@@ -451,16 +446,16 @@
     "timestamp": "2026-12-16T00:00:00Z",
     "count": 1,
     "uniques": 1
+   },
+   {
+    "timestamp": "2026-12-17T00:00:00Z",
+    "count": 10,
+    "uniques": 2
    }
   ],
-  "clones_14d": 346,
-  "clones_14d_unique": 188,
+  "clones_14d": 329,
+  "clones_14d_unique": 179,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-03T00:00:00Z",
-    "count": 24,
-    "uniques": 15
-   },
    {
     "timestamp": "2026-12-04T00:00:00Z",
     "count": 31,
@@ -525,6 +520,11 @@
     "timestamp": "2026-12-16T00:00:00Z",
     "count": 12,
     "uniques": 9
+   },
+   {
+    "timestamp": "2026-12-17T00:00:00Z",
+    "count": 7,
+    "uniques": 6
    }
   ],
   "referrers": [
@@ -548,8 +548,8 @@
    {
     "path": "/florianbaethge/simple_irrigation",
     "title": "Overview",
-    "count": 26,
-    "uniques": 20
+    "count": 23,
+    "uniques": 19
    },
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/docs/card.md",
@@ -564,20 +564,26 @@
     "uniques": 5
    },
    {
-    "path": "/florianbaethge/simple_irrigation/issues",
-    "title": "/issues",
-    "count": 4,
+    "path": "/florianbaethge/simple_irrigation/blob/main/docs/zones.md",
+    "title": "/blob/main/docs/zones.md",
+    "count": 3,
     "uniques": 3
    },
    {
-    "path": "/florianbaethge/simple_irrigation/blob/main/docs/automations.md",
-    "title": "/blob/main/docs/automations.md",
+    "path": "/florianbaethge/simple_irrigation/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 2
+   },
+   {
+    "path": "/florianbaethge/simple_irrigation/blob/main/README.md",
+    "title": "/blob/main/README.md",
     "count": 2,
     "uniques": 2
    },
    {
-    "path": "/florianbaethge/simple_irrigation/blob/main/docs/zones.md",
-    "title": "/blob/main/docs/zones.md",
+    "path": "/florianbaethge/simple_irrigation/blob/main/docs/automations.md",
+    "title": "/blob/main/docs/automations.md",
     "count": 2,
     "uniques": 2
    },
@@ -594,14 +600,8 @@
     "uniques": 1
    },
    {
-    "path": "/florianbaethge/simple_irrigation/actions",
-    "title": "/actions",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/florianbaethge/simple_irrigation/blob/main/README.md",
-    "title": "/blob/main/README.md",
+    "path": "/florianbaethge/simple_irrigation/blob/main/docs/runs.md",
+    "title": "/blob/main/docs/runs.md",
     "count": 1,
     "uniques": 1
    }
@@ -2384,6 +2384,20 @@
    "views_14d": 58,
    "views_14d_unique": 28,
    "clones_14d": 346,
+   "latest_release": "v1.14.0"
+  },
+  {
+   "date": "2026-12-18",
+   "collected_at": "2026-12-18T11:15:55Z",
+   "stars": 13,
+   "forks": 8,
+   "watchers": 1,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 2803,
+   "views_14d": 62,
+   "views_14d_unique": 28,
+   "clones_14d": 329,
    "latest_release": "v1.14.0"
   }
  ]
