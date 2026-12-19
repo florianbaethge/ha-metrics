@@ -2,8 +2,8 @@
  "repo": "florianbaethge/simple_irrigation",
  "current": {
   "repo": "florianbaethge/simple_irrigation",
-  "collected_at": "2026-12-18T11:15:55Z",
-  "date": "2026-12-18",
+  "collected_at": "2026-12-19T10:43:52Z",
+  "date": "2026-12-19",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -47,7 +47,7 @@
     "assets": [
      {
       "name": "simple_irrigation.zip",
-      "downloads": 466
+      "downloads": 468
      }
     ],
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
@@ -357,7 +357,7 @@
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 2803,
+  "downloads_total": 2805,
   "latest_release": {
    "tag": "v1.14.0",
    "name": "v1.14.0",
@@ -366,7 +366,7 @@
    "assets": [
     {
      "name": "simple_irrigation.zip",
-     "downloads": 466
+     "downloads": 468
     }
    ],
    "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
@@ -379,14 +379,9 @@
     "url": "https://github.com/maartenla/simple_irrigation"
    }
   ],
-  "views_14d": 62,
-  "views_14d_unique": 28,
+  "views_14d": 56,
+  "views_14d_unique": 26,
   "views_daily": [
-   {
-    "timestamp": "2026-12-04T00:00:00Z",
-    "count": 6,
-    "uniques": 3
-   },
    {
     "timestamp": "2026-12-05T00:00:00Z",
     "count": 6,
@@ -451,16 +446,16 @@
     "timestamp": "2026-12-17T00:00:00Z",
     "count": 10,
     "uniques": 2
+   },
+   {
+    "timestamp": "2026-12-18T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 329,
-  "clones_14d_unique": 179,
+  "clones_14d": 302,
+  "clones_14d_unique": 159,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-04T00:00:00Z",
-    "count": 31,
-    "uniques": 29
-   },
    {
     "timestamp": "2026-12-05T00:00:00Z",
     "count": 34,
@@ -525,13 +520,18 @@
     "timestamp": "2026-12-17T00:00:00Z",
     "count": 7,
     "uniques": 6
+   },
+   {
+    "timestamp": "2026-12-18T00:00:00Z",
+    "count": 4,
+    "uniques": 4
    }
   ],
   "referrers": [
    {
     "referrer": "Google",
-    "count": 6,
-    "uniques": 5
+    "count": 5,
+    "uniques": 4
    },
    {
     "referrer": "DuckDuckGo",
@@ -548,20 +548,20 @@
    {
     "path": "/florianbaethge/simple_irrigation",
     "title": "Overview",
-    "count": 23,
-    "uniques": 19
+    "count": 20,
+    "uniques": 17
    },
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/docs/card.md",
     "title": "/blob/main/docs/card.md",
-    "count": 7,
-    "uniques": 6
+    "count": 6,
+    "uniques": 5
    },
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/docs/panel.md",
     "title": "/blob/main/docs/panel.md",
-    "count": 5,
-    "uniques": 5
+    "count": 4,
+    "uniques": 4
    },
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/docs/zones.md",
@@ -2398,6 +2398,20 @@
    "views_14d": 62,
    "views_14d_unique": 28,
    "clones_14d": 329,
+   "latest_release": "v1.14.0"
+  },
+  {
+   "date": "2026-12-19",
+   "collected_at": "2026-12-19T10:43:52Z",
+   "stars": 13,
+   "forks": 8,
+   "watchers": 1,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 2805,
+   "views_14d": 56,
+   "views_14d_unique": 26,
+   "clones_14d": 302,
    "latest_release": "v1.14.0"
   }
  ]
