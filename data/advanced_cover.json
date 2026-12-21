@@ -2,8 +2,8 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-12-20T10:47:30Z",
-  "date": "2026-12-20",
+  "collected_at": "2026-12-21T12:56:19Z",
+  "date": "2026-12-21",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -20,7 +20,7 @@
     "title": "Dependency Dashboard",
     "user": "renovate[bot]",
     "created_at": "2026-12-07T17:13:15Z",
-    "updated_at": "2026-12-15T20:46:27Z",
+    "updated_at": "2026-12-20T21:10:55Z",
     "comments": 0,
     "labels": [],
     "url": "https://github.com/florianbaethge/advanced_cover/issues/31"
@@ -304,11 +304,6 @@
   "views_14d_unique": 4,
   "views_daily": [
    {
-    "timestamp": "2026-12-06T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
     "timestamp": "2026-12-07T00:00:00Z",
     "count": 2,
     "uniques": 1
@@ -372,16 +367,16 @@
     "timestamp": "2026-12-19T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-20T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
   "clones_14d": 158,
-  "clones_14d_unique": 54,
+  "clones_14d_unique": 55,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-06T00:00:00Z",
-    "count": 4,
-    "uniques": 2
-   },
    {
     "timestamp": "2026-12-07T00:00:00Z",
     "count": 66,
@@ -446,6 +441,11 @@
     "timestamp": "2026-12-19T00:00:00Z",
     "count": 4,
     "uniques": 4
+   },
+   {
+    "timestamp": "2026-12-20T00:00:00Z",
+    "count": 4,
+    "uniques": 3
    }
   ],
   "referrers": [],
@@ -2304,6 +2304,20 @@
   {
    "date": "2026-12-20",
    "collected_at": "2026-12-20T10:47:30Z",
+   "stars": 2,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 180,
+   "views_14d": 22,
+   "views_14d_unique": 4,
+   "clones_14d": 158,
+   "latest_release": "v0.11.1"
+  },
+  {
+   "date": "2026-12-21",
+   "collected_at": "2026-12-21T12:56:19Z",
    "stars": 2,
    "forks": 1,
    "watchers": 0,
