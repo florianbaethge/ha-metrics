@@ -2,8 +2,8 @@
  "repo": "florianbaethge/bedtime_stories",
  "current": {
   "repo": "florianbaethge/bedtime_stories",
-  "collected_at": "2026-12-22T12:38:45Z",
-  "date": "2026-12-22",
+  "collected_at": "2026-12-23T12:16:02Z",
+  "date": "2026-12-23",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -29,15 +29,7 @@
   "open_prs": [],
   "open_issues_count": 1,
   "open_prs_count": 0,
-  "recently_closed": [
-   {
-    "number": 22,
-    "title": "frontend: use the entity state names from home-assistant-js-websocket",
-    "is_pr": true,
-    "closed_at": "2026-12-15T20:45:41Z",
-    "url": "https://github.com/florianbaethge/bedtime_stories/pull/22"
-   }
-  ],
+  "recently_closed": [],
   "releases": [
    {
     "tag": "v0.8.1",
@@ -231,11 +223,6 @@
   "views_14d_unique": 1,
   "views_daily": [
    {
-    "timestamp": "2026-12-08T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
     "timestamp": "2026-12-09T00:00:00Z",
     "count": 0,
     "uniques": 0
@@ -299,16 +286,16 @@
     "timestamp": "2026-12-21T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-22T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 64,
-  "clones_14d_unique": 29,
+  "clones_14d": 57,
+  "clones_14d_unique": 26,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-08T00:00:00Z",
-    "count": 11,
-    "uniques": 7
-   },
    {
     "timestamp": "2026-12-09T00:00:00Z",
     "count": 1,
@@ -373,6 +360,11 @@
     "timestamp": "2026-12-21T00:00:00Z",
     "count": 3,
     "uniques": 3
+   },
+   {
+    "timestamp": "2026-12-22T00:00:00Z",
+    "count": 4,
+    "uniques": 4
    }
   ],
   "referrers": [],
@@ -2232,6 +2224,20 @@
    "views_14d": 2,
    "views_14d_unique": 1,
    "clones_14d": 64,
+   "latest_release": "v0.8.1"
+  },
+  {
+   "date": "2026-12-23",
+   "collected_at": "2026-12-23T12:16:02Z",
+   "stars": 2,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 74,
+   "views_14d": 2,
+   "views_14d_unique": 1,
+   "clones_14d": 57,
    "latest_release": "v0.8.1"
   }
  ]
