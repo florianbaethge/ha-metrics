@@ -2,8 +2,8 @@
  "repo": "florianbaethge/bedtime_stories",
  "current": {
   "repo": "florianbaethge/bedtime_stories",
-  "collected_at": "2026-12-23T12:16:02Z",
-  "date": "2026-12-23",
+  "collected_at": "2026-12-24T12:23:57Z",
+  "date": "2026-12-24",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -2229,6 +2229,20 @@
   {
    "date": "2026-12-23",
    "collected_at": "2026-12-23T12:16:02Z",
+   "stars": 2,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 74,
+   "views_14d": 2,
+   "views_14d_unique": 1,
+   "clones_14d": 57,
+   "latest_release": "v0.8.1"
+  },
+  {
+   "date": "2026-12-24",
+   "collected_at": "2026-12-24T12:23:57Z",
    "stars": 2,
    "forks": 0,
    "watchers": 0,
