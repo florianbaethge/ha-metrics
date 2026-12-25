@@ -2,8 +2,8 @@
  "repo": "florianbaethge/simple_irrigation",
  "current": {
   "repo": "florianbaethge/simple_irrigation",
-  "collected_at": "2026-12-24T12:23:39Z",
-  "date": "2026-12-24",
+  "collected_at": "2026-12-25T12:09:27Z",
+  "date": "2026-12-25",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -39,7 +39,7 @@
     "assets": [
      {
       "name": "simple_irrigation.zip",
-      "downloads": 475
+      "downloads": 479
      }
     ],
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
@@ -349,7 +349,7 @@
     "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v0.1.0"
    }
   ],
-  "downloads_total": 2812,
+  "downloads_total": 2816,
   "latest_release": {
    "tag": "v1.14.0",
    "name": "v1.14.0",
@@ -358,26 +358,16 @@
    "assets": [
     {
      "name": "simple_irrigation.zip",
-     "downloads": 475
+     "downloads": 479
     }
    ],
    "url": "https://github.com/florianbaethge/simple_irrigation/releases/tag/v1.14.0"
   },
   "stars_last_7d": [],
   "forks_last_7d": [],
-  "views_14d": 42,
-  "views_14d_unique": 23,
+  "views_14d": 40,
+  "views_14d_unique": 21,
   "views_daily": [
-   {
-    "timestamp": "2026-12-09T00:00:00Z",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "timestamp": "2026-12-10T00:00:00Z",
-    "count": 3,
-    "uniques": 3
-   },
    {
     "timestamp": "2026-12-11T00:00:00Z",
     "count": 0,
@@ -437,21 +427,21 @@
     "timestamp": "2026-12-22T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-23T00:00:00Z",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "timestamp": "2026-12-24T00:00:00Z",
+    "count": 0,
+    "uniques": 0
    }
   ],
-  "clones_14d": 519,
-  "clones_14d_unique": 292,
+  "clones_14d": 461,
+  "clones_14d_unique": 321,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-09T00:00:00Z",
-    "count": 114,
-    "uniques": 19
-   },
-   {
-    "timestamp": "2026-12-10T00:00:00Z",
-    "count": 9,
-    "uniques": 8
-   },
    {
     "timestamp": "2026-12-11T00:00:00Z",
     "count": 1,
@@ -511,13 +501,23 @@
     "timestamp": "2026-12-22T00:00:00Z",
     "count": 115,
     "uniques": 110
+   },
+   {
+    "timestamp": "2026-12-23T00:00:00Z",
+    "count": 57,
+    "uniques": 54
+   },
+   {
+    "timestamp": "2026-12-24T00:00:00Z",
+    "count": 8,
+    "uniques": 8
    }
   ],
   "referrers": [
    {
     "referrer": "Google",
-    "count": 3,
-    "uniques": 3
+    "count": 2,
+    "uniques": 2
    },
    {
     "referrer": "github.com",
@@ -534,14 +534,20 @@
    {
     "path": "/florianbaethge/simple_irrigation",
     "title": "Overview",
-    "count": 17,
-    "uniques": 15
+    "count": 15,
+    "uniques": 13
    },
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/docs/card.md",
     "title": "/blob/main/docs/card.md",
-    "count": 5,
-    "uniques": 5
+    "count": 4,
+    "uniques": 4
+   },
+   {
+    "path": "/florianbaethge/simple_irrigation/blob/main/docs/panel.md",
+    "title": "/blob/main/docs/panel.md",
+    "count": 3,
+    "uniques": 3
    },
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/README.md",
@@ -552,12 +558,6 @@
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/docs/automations.md",
     "title": "/blob/main/docs/automations.md",
-    "count": 2,
-    "uniques": 2
-   },
-   {
-    "path": "/florianbaethge/simple_irrigation/blob/main/docs/panel.md",
-    "title": "/blob/main/docs/panel.md",
     "count": 2,
     "uniques": 2
    },
@@ -2468,6 +2468,20 @@
    "views_14d": 42,
    "views_14d_unique": 23,
    "clones_14d": 519,
+   "latest_release": "v1.14.0"
+  },
+  {
+   "date": "2026-12-25",
+   "collected_at": "2026-12-25T12:09:27Z",
+   "stars": 14,
+   "forks": 8,
+   "watchers": 1,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 2816,
+   "views_14d": 40,
+   "views_14d_unique": 21,
+   "clones_14d": 461,
    "latest_release": "v1.14.0"
   }
  ]

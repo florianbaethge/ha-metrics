@@ -2,8 +2,8 @@
  "repo": "florianbaethge/advanced_cover",
  "current": {
   "repo": "florianbaethge/advanced_cover",
-  "collected_at": "2026-12-24T12:24:15Z",
-  "date": "2026-12-24",
+  "collected_at": "2026-12-25T12:10:04Z",
+  "date": "2026-12-25",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -292,19 +292,9 @@
   },
   "stars_last_7d": [],
   "forks_last_7d": [],
-  "views_14d": 17,
-  "views_14d_unique": 3,
+  "views_14d": 15,
+  "views_14d_unique": 4,
   "views_daily": [
-   {
-    "timestamp": "2026-12-09T00:00:00Z",
-    "count": 5,
-    "uniques": 1
-   },
-   {
-    "timestamp": "2026-12-10T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-12-11T00:00:00Z",
     "count": 5,
@@ -364,21 +354,21 @@
     "timestamp": "2026-12-22T00:00:00Z",
     "count": 0,
     "uniques": 0
-   }
-  ],
-  "clones_14d": 66,
-  "clones_14d_unique": 34,
-  "clones_daily": [
+   },
    {
-    "timestamp": "2026-12-09T00:00:00Z",
+    "timestamp": "2026-12-23T00:00:00Z",
     "count": 3,
     "uniques": 2
    },
    {
-    "timestamp": "2026-12-10T00:00:00Z",
-    "count": 3,
-    "uniques": 3
-   },
+    "timestamp": "2026-12-24T00:00:00Z",
+    "count": 0,
+    "uniques": 0
+   }
+  ],
+  "clones_14d": 63,
+  "clones_14d_unique": 32,
+  "clones_daily": [
    {
     "timestamp": "2026-12-11T00:00:00Z",
     "count": 1,
@@ -438,6 +428,16 @@
     "timestamp": "2026-12-22T00:00:00Z",
     "count": 3,
     "uniques": 3
+   },
+   {
+    "timestamp": "2026-12-23T00:00:00Z",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "timestamp": "2026-12-24T00:00:00Z",
+    "count": 1,
+    "uniques": 1
    }
   ],
   "referrers": [],
@@ -445,24 +445,18 @@
    {
     "path": "/florianbaethge/advanced_cover",
     "title": "Overview",
-    "count": 11,
-    "uniques": 3
+    "count": 13,
+    "uniques": 4
    },
    {
     "path": "/florianbaethge/advanced_cover/issues",
     "title": "/issues",
-    "count": 3,
+    "count": 1,
     "uniques": 1
    },
    {
     "path": "/florianbaethge/advanced_cover/issues/31",
     "title": "/issues/31",
-    "count": 2,
-    "uniques": 1
-   },
-   {
-    "path": "/florianbaethge/advanced_cover/pulls",
-    "title": "/pulls",
     "count": 1,
     "uniques": 1
    }
@@ -2343,6 +2337,20 @@
    "views_14d": 17,
    "views_14d_unique": 3,
    "clones_14d": 66,
+   "latest_release": "v0.11.1"
+  },
+  {
+   "date": "2026-12-25",
+   "collected_at": "2026-12-25T12:10:04Z",
+   "stars": 2,
+   "forks": 1,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 181,
+   "views_14d": 15,
+   "views_14d_unique": 4,
+   "clones_14d": 63,
    "latest_release": "v0.11.1"
   }
  ]
