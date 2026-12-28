@@ -2,8 +2,8 @@
  "repo": "florianbaethge/simple_irrigation",
  "current": {
   "repo": "florianbaethge/simple_irrigation",
-  "collected_at": "2026-12-27T11:45:26Z",
-  "date": "2026-12-27",
+  "collected_at": "2026-12-28T14:11:48Z",
+  "date": "2026-12-28",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -20,7 +20,7 @@
     "title": "Dependency Dashboard",
     "user": "renovate[bot]",
     "created_at": "2026-12-07T17:13:50Z",
-    "updated_at": "2026-12-25T19:05:40Z",
+    "updated_at": "2026-12-27T12:00:43Z",
     "comments": 0,
     "labels": [],
     "url": "https://github.com/florianbaethge/simple_irrigation/issues/76"
@@ -365,14 +365,9 @@
   },
   "stars_last_7d": [],
   "forks_last_7d": [],
-  "views_14d": 32,
+  "views_14d": 31,
   "views_14d_unique": 19,
   "views_daily": [
-   {
-    "timestamp": "2026-12-13T00:00:00Z",
-    "count": 6,
-    "uniques": 2
-   },
    {
     "timestamp": "2026-12-14T00:00:00Z",
     "count": 1,
@@ -437,16 +432,16 @@
     "timestamp": "2026-12-26T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-27T00:00:00Z",
+    "count": 5,
+    "uniques": 2
    }
   ],
-  "clones_14d": 476,
-  "clones_14d_unique": 335,
+  "clones_14d": 467,
+  "clones_14d_unique": 326,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-13T00:00:00Z",
-    "count": 15,
-    "uniques": 15
-   },
    {
     "timestamp": "2026-12-14T00:00:00Z",
     "count": 0,
@@ -511,6 +506,11 @@
     "timestamp": "2026-12-26T00:00:00Z",
     "count": 18,
     "uniques": 16
+   },
+   {
+    "timestamp": "2026-12-27T00:00:00Z",
+    "count": 6,
+    "uniques": 5
    }
   ],
   "referrers": [
@@ -529,14 +529,8 @@
    {
     "path": "/florianbaethge/simple_irrigation",
     "title": "Overview",
-    "count": 11,
+    "count": 12,
     "uniques": 11
-   },
-   {
-    "path": "/florianbaethge/simple_irrigation/blob/main/docs/card.md",
-    "title": "/blob/main/docs/card.md",
-    "count": 3,
-    "uniques": 3
    },
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/docs/panel.md",
@@ -545,14 +539,8 @@
     "uniques": 3
    },
    {
-    "path": "/florianbaethge/simple_irrigation/blob/main/docs/automations.md",
-    "title": "/blob/main/docs/automations.md",
-    "count": 2,
-    "uniques": 2
-   },
-   {
-    "path": "/florianbaethge/simple_irrigation/blob/main/docs/zones.md",
-    "title": "/blob/main/docs/zones.md",
+    "path": "/florianbaethge/simple_irrigation/blob/main/docs/card.md",
+    "title": "/blob/main/docs/card.md",
     "count": 2,
     "uniques": 2
    },
@@ -569,20 +557,32 @@
     "uniques": 1
    },
    {
+    "path": "/florianbaethge/simple_irrigation/blob/main/docs/automations.md",
+    "title": "/blob/main/docs/automations.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
     "path": "/florianbaethge/simple_irrigation/blob/main/docs/schedules.md",
     "title": "/blob/main/docs/schedules.md",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/florianbaethge/simple_irrigation/blob/main/docs/water.md",
-    "title": "/blob/main/docs/water.md",
+    "path": "/florianbaethge/simple_irrigation/blob/main/docs/zones.md",
+    "title": "/blob/main/docs/zones.md",
     "count": 1,
     "uniques": 1
    },
    {
     "path": "/florianbaethge/simple_irrigation/blob/main/screenshots/card_compact.png",
     "title": "/blob/main/screenshots/card_compact.png",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/florianbaethge/simple_irrigation/blob/main/screenshots/card_editor.png",
+    "title": "/blob/main/screenshots/card_editor.png",
     "count": 1,
     "uniques": 1
    }
@@ -2505,6 +2505,20 @@
    "views_14d": 32,
    "views_14d_unique": 19,
    "clones_14d": 476,
+   "latest_release": "v1.14.0"
+  },
+  {
+   "date": "2026-12-28",
+   "collected_at": "2026-12-28T14:11:48Z",
+   "stars": 14,
+   "forks": 8,
+   "watchers": 1,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 2823,
+   "views_14d": 31,
+   "views_14d_unique": 19,
+   "clones_14d": 467,
    "latest_release": "v1.14.0"
   }
  ]
