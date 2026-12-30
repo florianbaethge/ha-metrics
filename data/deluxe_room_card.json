@@ -2,8 +2,8 @@
  "repo": "florianbaethge/deluxe_room_card",
  "current": {
   "repo": "florianbaethge/deluxe_room_card",
-  "collected_at": "2026-12-29T13:29:42Z",
-  "date": "2026-12-29",
+  "collected_at": "2026-12-30T12:48:26Z",
+  "date": "2026-12-30",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -119,11 +119,6 @@
   "views_14d_unique": 0,
   "views_daily": [
    {
-    "timestamp": "2026-12-15T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
-   {
     "timestamp": "2026-12-16T00:00:00Z",
     "count": 0,
     "uniques": 0
@@ -185,18 +180,18 @@
    },
    {
     "timestamp": "2026-12-28T00:00:00Z",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-29T00:00:00Z",
     "count": 0,
     "uniques": 0
    }
   ],
-  "clones_14d": 44,
-  "clones_14d_unique": 24,
+  "clones_14d": 35,
+  "clones_14d_unique": 19,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-15T00:00:00Z",
-    "count": 12,
-    "uniques": 8
-   },
    {
     "timestamp": "2026-12-16T00:00:00Z",
     "count": 3,
@@ -261,6 +256,11 @@
     "timestamp": "2026-12-28T00:00:00Z",
     "count": 4,
     "uniques": 4
+   },
+   {
+    "timestamp": "2026-12-29T00:00:00Z",
+    "count": 3,
+    "uniques": 3
    }
   ],
   "referrers": [],
@@ -2211,6 +2211,20 @@
    "views_14d": 0,
    "views_14d_unique": 0,
    "clones_14d": 44,
+   "latest_release": "v0.4.3"
+  },
+  {
+   "date": "2026-12-30",
+   "collected_at": "2026-12-30T12:48:26Z",
+   "stars": 1,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 0,
+   "downloads_total": 0,
+   "views_14d": 0,
+   "views_14d_unique": 0,
+   "clones_14d": 35,
    "latest_release": "v0.4.3"
   }
  ]
