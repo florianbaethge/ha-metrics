@@ -2,8 +2,8 @@
  "repo": "florianbaethge/bedtime_stories",
  "current": {
   "repo": "florianbaethge/bedtime_stories",
-  "collected_at": "2026-12-31T13:02:40Z",
-  "date": "2026-12-31",
+  "collected_at": "2027-01-01T13:37:23Z",
+  "date": "2027-01-01",
   "errors": [
    "stargazers: Namen nicht ermittelbar -- METRICS_TOKEN braeuchte dafuer 'Contents: Read and write'. Die Sternzahl selbst kommt aus /repos und stimmt weiterhin."
   ],
@@ -12,7 +12,7 @@
   "stars": 2,
   "forks": 0,
   "watchers": 0,
-  "pushed_at": "2026-12-15T20:45:45Z",
+  "pushed_at": "2027-01-01T00:12:23Z",
   "archived": false,
   "open_issues": [
    {
@@ -20,15 +20,29 @@
     "title": "Dependency Dashboard",
     "user": "renovate[bot]",
     "created_at": "2026-12-07T17:12:24Z",
-    "updated_at": "2026-12-27T12:44:43Z",
+    "updated_at": "2027-01-01T00:12:22Z",
     "comments": 0,
     "labels": [],
     "url": "https://github.com/florianbaethge/bedtime_stories/issues/21"
    }
   ],
-  "open_prs": [],
+  "open_prs": [
+   {
+    "number": 23,
+    "title": "chore(deps): lock file maintenance",
+    "user": "renovate[bot]",
+    "created_at": "2027-01-01T00:12:18Z",
+    "updated_at": "2027-01-01T00:12:20Z",
+    "comments": 0,
+    "labels": [
+     "dependencies"
+    ],
+    "url": "https://github.com/florianbaethge/bedtime_stories/pull/23",
+    "draft": false
+   }
+  ],
   "open_issues_count": 1,
-  "open_prs_count": 0,
+  "open_prs_count": 1,
   "recently_closed": [],
   "releases": [
    {
@@ -219,14 +233,9 @@
   },
   "stars_last_7d": [],
   "forks_last_7d": [],
-  "views_14d": 2,
-  "views_14d_unique": 2,
+  "views_14d": 3,
+  "views_14d_unique": 3,
   "views_daily": [
-   {
-    "timestamp": "2026-12-17T00:00:00Z",
-    "count": 0,
-    "uniques": 0
-   },
    {
     "timestamp": "2026-12-18T00:00:00Z",
     "count": 0,
@@ -291,16 +300,16 @@
     "timestamp": "2026-12-30T00:00:00Z",
     "count": 0,
     "uniques": 0
+   },
+   {
+    "timestamp": "2026-12-31T00:00:00Z",
+    "count": 1,
+    "uniques": 1
    }
   ],
-  "clones_14d": 53,
-  "clones_14d_unique": 32,
+  "clones_14d": 51,
+  "clones_14d_unique": 31,
   "clones_daily": [
-   {
-    "timestamp": "2026-12-17T00:00:00Z",
-    "count": 4,
-    "uniques": 4
-   },
    {
     "timestamp": "2026-12-18T00:00:00Z",
     "count": 2,
@@ -365,6 +374,11 @@
     "timestamp": "2026-12-30T00:00:00Z",
     "count": 4,
     "uniques": 4
+   },
+   {
+    "timestamp": "2026-12-31T00:00:00Z",
+    "count": 2,
+    "uniques": 2
    }
   ],
   "referrers": [
@@ -378,8 +392,8 @@
    {
     "path": "/florianbaethge/bedtime_stories",
     "title": "Overview",
-    "count": 1,
-    "uniques": 1
+    "count": 2,
+    "uniques": 2
    },
    {
     "path": "/florianbaethge/bedtime_stories/blob/main/docs/card.md",
@@ -2362,6 +2376,20 @@
    "views_14d": 2,
    "views_14d_unique": 2,
    "clones_14d": 53,
+   "latest_release": "v0.8.1"
+  },
+  {
+   "date": "2027-01-01",
+   "collected_at": "2027-01-01T13:37:23Z",
+   "stars": 2,
+   "forks": 0,
+   "watchers": 0,
+   "open_issues_count": 1,
+   "open_prs_count": 1,
+   "downloads_total": 76,
+   "views_14d": 3,
+   "views_14d_unique": 3,
+   "clones_14d": 51,
    "latest_release": "v0.8.1"
   }
  ]
